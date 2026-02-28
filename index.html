@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>🎂 Happy Birthday Pragati! 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="gift-box">
+                <div class="gift-lid">
+                    <div class="gift-bow"></div>
+                </div>
+                <div class="gift-body"></div>
+            </div>
+            <p class="loader-text">Unwrapping something special...</p>
+        </div>
+    </div>
+
+    <!-- Floating Elements Container -->
+    <div id="floating-hearts"></div>
+    <div id="sparkles"></div>
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Audio Toggle -->
+    <button id="music-toggle" class="music-btn" title="Toggle Music">
+        <span class="music-icon">🎵</span>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="music/birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ===== SECTION 1: HERO / LANDING ===== -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <div class="hero-content">
+            <div class="crown-emoji animate-bounce">👑</div>
+            <h3 class="hero-subtitle animate-fadeInDown">Happy Birthday To My Bestest</h3>
+            <h1 class="hero-title animate-fadeInUp">
+                <span class="gradient-text">Pragati</span>
+                <span class="sparkle-star">✨</span>
+            </h1>
+            <div class="hero-nicknames animate-fadeInUp delay-1">
+                <span class="nickname-tag">Pikuu</span>
+                <span class="nickname-tag">Choduu</span>
+                <span class="nickname-tag">Jadhal</span>
+            </div>
+            <div class="cake-emoji animate-float">🎂</div>
+            <p class="hero-date animate-fadeIn delay-2">🎀 Your Special Day 🎀</p>
+            <a href="#wishes" class="scroll-down-btn animate-fadeIn delay-3">
+                <span>Scroll Down Pikuu ↓</span>
+            </a>
+        </div>
+        <div class="balloon-container">
+            <div class="balloon balloon-1">🎈</div>
+            <div class="balloon balloon-2">🎈</div>
+            <div class="balloon balloon-3">🎈</div>
+            <div class="balloon balloon-4">🎈</div>
+            <div class="balloon balloon-5">🎈</div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 2: BIRTHDAY WISHES ===== -->
+    <section id="wishes" class="section wishes-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="emoji-header">💖</span>
+                <h2 class="section-title">Birthday Wishes</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="wishes-card glass-card reveal">
+                <div class="quote-mark">"</div>
+                <p class="wish-text">
+                    Happiest Birthday to my Pragati — the most amazing, beautiful, and wonderful human I know! 🎉
+                </p>
+                <p class="wish-text">
+                    Aaj ka din sirf tera hai, Pikuu! You deserve every bit of happiness, 
+                    every smile, every laugh, and every beautiful moment this day can bring. 🌸
+                </p>
+                <p class="wish-text">
+                    Tu sirf meri best friend nahi hai — tu meri bestest friend hai, meri Jadhal, meri Choduu,
+                    meri ride-or-die, my favorite human on this entire planet. 💕
+                </p>
+                <p class="wish-text">
+                    Thank you for always supporting me through everything, for always being there when I needed someone, 
+                    and for feeding me every single day — mera pet aur dil dono bhar deti hai tu! 🍽️💕
+                </p>
+                <p class="wish-text highlight-text">
+                    May this year bring you everything your heart desires and more! 
+                    Keep shining, keep being the incredible Pragati you are! ✨
+                </p>
+                <div class="wish-signature">
+                    <span class="heart-divider">♡ ♡ ♡</span>
+                    <p>With all my love,</p>
+                    <p class="signature-name">Tera Bestie Forever 💝</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 3: REASONS I LOVE YOU ===== -->
+    <section id="reasons" class="section reasons-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="emoji-header">🌟</span>
+                <h2 class="section-title">Why You're The Best</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card glass-card reveal reveal-delay-1">
+                    <div class="reason-icon">💫</div>
+                    <h3>Your Smile</h3>
+                    <p>Pragati, teri smile literally duniya ki sabse beautiful cheez hai. Room light up ho jaata hai!</p>
+                </div>
+                <div class="reason-card glass-card reveal reveal-delay-2">
+                    <div class="reason-icon">🍽️</div>
+                    <h3>You Feed Me Daily</h3>
+                    <p>Har din ka khaana, every meal you make sure I'm fed — Pikuu tu meri personal chef hai! Love you for this!</p>
+                </div>
+                <div class="reason-card glass-card reveal reveal-delay-3">
+                    <div class="reason-icon">💪</div>
+                    <h3>Always Supporting Me</h3>
+                    <p>No matter what happens, tu hamesha mera support system hai. Mere har decision mein tu hai!</p>
+                </div>
+                <div class="reason-card glass-card reveal reveal-delay-4">
+                    <div class="reason-icon">😂</div>
+                    <h3>Our Crazy Laughs</h3>
+                    <p>Tere saath hasi nahi rukti! Tu khud hase ya mujhe hasaye — best therapy hai tu!</p>
+                </div>
+                <div class="reason-card glass-card reveal reveal-delay-5">
+                    <div class="reason-icon">🫶</div>
+                    <h3>Your Golden Heart</h3>
+                    <p>The biggest, kindest heart that cares for everyone unconditionally. Pragati, tu ek gem hai!</p>
+                </div>
+                <div class="reason-card glass-card reveal reveal-delay-6">
+                    <div class="reason-icon">✨</div>
+                    <h3>The Bestest Friend</h3>
+                    <p>Duniya mein aur koi nahi milega tere jaisa! Life is 100x better with you in it! 💕</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 4: PHOTO GALLERY ===== -->
+    <section id="gallery" class="section gallery-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="emoji-header">📸</span>
+                <h2 class="section-title">Our Best Moments</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Every picture tells our story 💕</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Photo 1 -->
+                <div class="gallery-item reveal" data-caption="Us being us! 💕">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/IMG_3910.JPG" alt="Best Moment 1" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="overlay-icon">💖</span>
+                            <p class="overlay-text">Us being us! 💕</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 2 -->
+                <div class="gallery-item reveal reveal-delay-1" data-caption="Best day ever! 🌸">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/IMG_4281.JPG" alt="Best Moment 2" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="overlay-icon">🌟</span>
+                            <p class="overlay-text">Best day ever! 🌸</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 3 -->
+                <div class="gallery-item reveal reveal-delay-2" data-caption="Partners in crime! 😎">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/IMG_3587.JPG" alt="Best Moment 3" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="overlay-icon">😍</span>
+                            <p class="overlay-text">Partners in crime! 😎</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 4 -->
+                <div class="gallery-item reveal reveal-delay-3" data-caption="Laughing till we cry! 😂">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/IMG_5031.JPG" alt="Best Moment 4" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="overlay-icon">💫</span>
+                            <p class="overlay-text">Laughing till we cry! 😂</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 5 -->
+                <div class="gallery-item reveal reveal-delay-4" data-caption="Pikuu & me! 🥰">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/92f6c899-6b1e-49b2-8765-3eb4bf4a79d7.JPG" alt="Best Moment 5" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="overlay-icon">🎀</span>
+                            <p class="overlay-text">Youu & me! 🥰</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Photo 6 -->
+                <div class="gallery-item reveal reveal-delay-5" data-caption="Memories forever! 💝">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/IMG_4225.JPG" alt="Best Moment 6" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="overlay-icon">✨</span>
+                            <p class="overlay-text">Memories forever! 💝</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close">&times;</button>
+        <button class="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next">&#10095;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Gallery Image">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- ===== SECTION 6: FINAL MESSAGE ===== -->
+    <section id="final" class="section final-section">
+        <div class="section-container">
+            <div class="final-content">
+                <div class="big-heart animate-heartbeat">💝</div>
+                <h2 class="final-title reveal">One Last Thing...</h2>
+                <div class="final-message glass-card reveal">
+                    <p>
+                        No matter where life takes us, no matter how far apart we might be,
+                        tu hamesha meri Pragati rahegi — meri bestest friend. 
+                    </p>
+                    <p>
+                        Thank you for always supporting me in everything. Thank you for feeding me every single day.
+                        Thank you for every laugh, every silly fight, every late night talk, and for just being YOU. 
+                    </p>
+                    <p class="final-highlight">
+                        Pragati, tu duniya ko better jagah banati hai just by existing.
+                        Never forget how special and loved you are! 🌸
+                    </p>
+                    <div class="final-sign-off">
+                        <p>Happiest Birthday, Pragati! 🎂🎉</p>
+                        <p class="forever-text">Bestest Friends Forever & Always 💕</p>
+                    </div>
+                </div>
+                <button id="surprise-btn" class="surprise-btn reveal">
+                    <span>🎁</span> Click for a Surprise! <span>🎁</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Made with 💖 for the most special person</p>
+            <p class="footer-year">Happy Birthday 2026 🎂</p>
+            <div class="footer-hearts">💕 💕 💕</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
